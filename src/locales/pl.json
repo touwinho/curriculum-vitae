@@ -1,12 +1,10 @@
 {
   "home": {
-    "nav": "Strona główna",
     "t1": "Cześć, jestem {{name}}",
     "p11": "Frontend Developer (React) z doświadczeniem QA Automation (Playwright). Łączę kreatywność i dbałość o szczegóły, tworząc nowoczesne, niezawodne aplikacje o najwyższej jakości.",
     "t2": "Z kim współpracowałem?"
   },
   "about": {
-    "nav": "O mnie",
     "title": "O mnie",
     "description": "To jest strona o mnie.",
     "c11": "Lata doświadczenia",
@@ -17,9 +15,13 @@
     "b31": "Pobierz CV"
   },
   "contact": {
-    "nav": "Kontakt",
     "title": "Kontakt",
     "description": "Skontaktuj się ze mną!"
+  },
+  "nav": {
+    "home": "Strona główna",
+    "about": "O mnie",
+    "contact": "Kontakt"
   },
   "notfound": {
     "title": "Strona nieznaleziona",

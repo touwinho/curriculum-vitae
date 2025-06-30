@@ -22,9 +22,9 @@ const Header: FC = () => {
       <Logo />
       <div className="flex items-center">
         <nav className={clsx('hidden text-xl mr-6', 'md:flex')}>
-          <NavButton title={t('home.nav')} path="/" />
-          <NavButton title={t('about.nav')} path="/about" />
-          {/* <NavButton title={t('contact.nav')} path="/contact" /> */}
+          <NavButton title={t('nav.home')} path="/" />
+          <NavButton title={t('nav.about')} path="/about" />
+          {/* <NavButton title={t('nav.contact')} path="/contact" /> */}
           {/* Uncomment if you have finished contact page */}
         </nav>
         <div className="flex items-center">

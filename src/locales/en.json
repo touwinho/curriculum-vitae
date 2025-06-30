@@ -1,12 +1,10 @@
 {
   "home": {
-    "nav": "Home",
     "t1": "Hi, I'm {{name}}",
     "p11": "Frontend Developer (React) with QA Automation (Playwright) experience. I combine creativity and attention to detail to build modern, reliable, and high-quality applications.",
     "t2": "Who have I collaborated with?"
   },
   "about": {
-    "nav": "About Me",
     "title": "About Me",
     "description": "This is about me page.",
     "c11": "Years of experience",
@@ -17,9 +15,13 @@
     "b31": "Download CV"
   },
   "contact": {
-    "nav": "Contact",
     "title": "Contact",
     "description": "Contact me!"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About Me",
+    "contact": "Contact"
   },
   "notfound": {
     "title": "Page not found",
