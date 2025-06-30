@@ -27,5 +27,9 @@
   },
   "footer": {
     "text": "All rights reserved"
+  },
+  "secret": {
+    "title": "Secret page",
+    "content": "This is a hidden subpage. You found it because you know the link!"
   }
 }
