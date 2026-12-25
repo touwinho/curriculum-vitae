@@ -6,7 +6,6 @@ import Counter from '@/components/Counter'
 import Button from '@/components/Button'
 import { Swiper, SwiperSlide } from 'swiper/react'
 import { Autoplay, Navigation, Pagination } from 'swiper/modules'
-//@ts-ignore
 import 'swiper/css'
 import { technologies } from '@/assets/images/technologies'
 
@@ -70,7 +69,7 @@ const About: FC = () => {
         >
           {technologies.map(({ name, alt, link }) => (
             <SwiperSlide key={name} className="select-none">
-              <a href={link} target="_blank">
+              <a href={link} target="_blank" rel="noreferrer">
                 <img className="h-24" src={name} alt={alt} />
               </a>
             </SwiperSlide>
