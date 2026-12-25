@@ -3,7 +3,6 @@ import { useTranslation } from 'react-i18next'
 import clsx from 'clsx'
 import { Swiper, SwiperSlide } from 'swiper/react'
 import { Autoplay, Navigation, Pagination } from 'swiper/modules'
-//@ts-ignore
 import 'swiper/css'
 import Section from '@/components/Section'
 import SectionWrapper from '@/components/SectionWrapper'
