@@ -11,12 +11,12 @@
   },
   "dependencies": {
     "clsx": "^2.1.1",
-    "i18next": "^24.2.1",
+    "i18next": "^26.3.4",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-i18next": "^15.4.0",
     "react-router-dom": "^7.1.1",
-    "swiper": "^11.2.1"
+    "swiper": "^12.1.2"
   },
   "devDependencies": {
     "@types/node": "^22.10.5",
